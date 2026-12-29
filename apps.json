@@ -1,0 +1,19 @@
+{
+  "active_until": "2027-12-23",
+  "updated_at": "2026-12-29 17:22",
+  "categories": ["Semua aplikasi", "TV Online", "Film & Series", "YouTube"],
+  "apps": [
+    {
+      "id": "RBTV",
+      "name": "RBTV",
+      "package_name": "com.example.adixtream",
+      "category": "TV Online",
+      "version": "v4.8.5",
+      "version_code": 485,
+      "size_mb": 77.8,
+      "icon_url": "https://raw.githubusercontent.com/eepunx/logo/refs/heads/main/jakTV.png",
+      "apk_url": "https://github.com/eepunx/qing2/raw/refs/heads/master/RBTV.apk",
+      "recommended": false
+    }
+  ]
+}
